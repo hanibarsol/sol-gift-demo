@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>הדגמת נגינה</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@700&display=swap">
+</head>
+<body style="margin:0;padding:20px 0;background:#fff">
+<div style="position:relative;max-width:480px;margin:0 auto;line-height:0">
+<video id="solDemo" src="https://hanibarsol.github.io/sol-gift-demo/demo.mp4" poster="https://hanibarsol.github.io/sol-gift-demo/poster.jpg" autoplay muted loop playsinline preload="auto" style="width:100%;height:auto;display:block;border:0"></video>
+<button id="solDemoSound" type="button" aria-label="הפעילו צליל" style="position:absolute;left:50%;top:13%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border:2px solid #fff;border-radius:24px;background:#E96711;color:#fff;font:700 17px Heebo,Arial,sans-serif;line-height:1;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.3)">
+<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#fff"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+<span>הפעילו צליל</span></button>
+</div>
+<script>
+(function(){var v=document.getElementById('solDemo'),b=document.getElementById('solDemoSound');if(!v||!b)return;
+b.addEventListener('click',function(){v.muted=false;v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});b.style.display='none';});
+v.addEventListener('click',function(){if(!v.muted){v.muted=true;b.style.display='flex';}});})();
+</script>
+</body>
+</html>
